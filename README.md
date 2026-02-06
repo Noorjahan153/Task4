@@ -105,14 +105,6 @@ Docker ensures the application environment is reproducible and consistent.
 
 Infrastructure is completely automated using Terraform.
 
-References
-
-Terraform AWS Provider Documentation
-
-Strapi Official Documentation
-
-Docker Documentation
-
 
 
 
